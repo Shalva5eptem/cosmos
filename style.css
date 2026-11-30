@@ -12,6 +12,8 @@ body {
     #242e3c 75%
   );
 }
+
+
 .saturn1 { display:flex;
 flex-direction:column;
 width: 1000px;
@@ -74,4 +76,37 @@ margin: 4000px;
     box-shadow:
         -15px 15px 30px rgba(0, 0, 0, 0.5),
         inset -15px -10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.earth {
+    width: 200px;
+    height: 200px;
+    background-image: url("https://cdn.rawgit.com/ManzDev/cursos-assets/gh-pages/css3/earth-2.jpg");
+    background-size: cover;
+    border-radius: 50%;
+    margin: 0 auto;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.2),
+                -8px -8px 15px black inset,
+                2px 2px 25px black inset;
+    animation: earth 20s linear infinite;
+}
+
+@keyframes earth {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 355px 0;
+    }
+}
+
+@keyframes stars {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 0 100%;
+    }
 }
